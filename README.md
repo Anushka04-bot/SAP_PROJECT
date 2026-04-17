@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-Complete-success)
 ![Version](https://img.shields.io/badge/Version-1.0-brightgreen)
 
-## 📋 Project Overview
+##  Project Overview
 
 This repository contains a comprehensive implementation of the **Order-to-Cash (O2C)** business process in **SAP SD (Sales & Distribution)** module for **TechGear Industries Pvt. Ltd.**, a fictitious electronics and computer hardware manufacturing company.
 
@@ -12,7 +12,7 @@ The project demonstrates end-to-end sales cycle management from customer inquiry
 
 ---
 
-## 🎯 Objective
+##  Objective
 
 To implement and document a complete SAP SD Order-to-Cash cycle covering:
 - Pre-sales activities (Master Data, Pricing, Organization Structure)
@@ -24,7 +24,7 @@ To implement and document a complete SAP SD Order-to-Cash cycle covering:
 
 ---
 
-## 🏢 Company Profile
+##  Company Profile
 
 **Company Name:** TechGear Industries Pvt. Ltd.  
 **Industry:** Electronics & Computer Hardware Manufacturing  
@@ -44,7 +44,7 @@ To implement and document a complete SAP SD Order-to-Cash cycle covering:
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 sap_o2c_project/
@@ -64,15 +64,15 @@ sap_o2c_project/
 
 ---
 
-## 🔧 Technology Stack
+##  Technology Stack
 
-| Component | Technology |
-|-----------|-----------|
-| **ERP Platform** | SAP ECC 6.0 / S/4HANA |
-| **Core Module** | SAP SD (Sales & Distribution) |
-| **Integration** | SAP FI (Finance), SAP MM (Materials) |
-| **Reporting** | Standard SAP Reports |
-| **Development** | ABAP (for custom reports) |
+| Component        | Technology |
+|-----------       |-----------                         |
+| **ERP Platform** | SAP ECC 6.0 / S/4HANA              |
+| **Core Module**  | SAP SD (Sales & Distribution)      |
+| **Integration**  | SAP FI (Finance), SAP MM (Materials) |
+| **Reporting**    | Standard SAP Reports |
+| **Development**  | ABAP (for custom reports) |
 
 ---
 
@@ -117,15 +117,15 @@ Billing (VF01) → Payment (F-28)
 
 ---
 
-## 📊 Test Scenarios Validated
+## Test Scenarios Validated
 
 | Test Case | Scenario | Status | Value |
 |-----------|----------|--------|-------|
-| TC_001 | Domestic B2B Sale | ✅ PASSED | ₹9.82 Lakhs |
-| TC_002 | Export Sale (FOB) | ✅ PASSED | USD 10,000 |
-| TC_003 | Returns & Credit Memo | ✅ PASSED | ₹1.96 Lakhs |
-| TC_004 | Cash Sale | ✅ PASSED | ₹14,750 |
-| TC_005 | Free Goods Promotion | ✅ PASSED | ₹29,500 |
+| TC_001 | Domestic B2B Sale |  PASSED | ₹9.82 Lakhs |
+| TC_002 | Export Sale (FOB) |  PASSED | USD 10,000 |
+| TC_003 | Returns & Credit Memo |  PASSED | ₹1.96 Lakhs |
+| TC_004 | Cash Sale |  PASSED | ₹14,750 |
+| TC_005 | Free Goods Promotion |  PASSED | ₹29,500 |
 
 **Overall Test Pass Rate:** 100% (5/5)
 
@@ -158,22 +158,22 @@ Billing (VF01) → Payment (F-28)
 
 ---
 
-## 🎓 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I have gained hands-on experience in:
 
-1. ✅ Configuring complete SAP SD organizational structure
-2. ✅ Creating and managing customer and material master data
-3. ✅ Implementing complex pricing procedures with discounts and taxes
-4. ✅ Executing complete O2C cycle from inquiry to payment
-5. ✅ Understanding SD-FI and SD-MM integration
-6. ✅ Handling exports, returns, and promotional scenarios
-7. ✅ Testing and validating business processes
-8. ✅ Creating comprehensive project documentation
+1.  Configuring complete SAP SD organizational structure
+2.  Creating and managing customer and material master data
+3.  Implementing complex pricing procedures with discounts and taxes
+4.  Executing complete O2C cycle from inquiry to payment
+5.  Understanding SD-FI and SD-MM integration
+6.  Handling exports, returns, and promotional scenarios
+7.  Testing and validating business processes
+8.  Creating comprehensive project documentation
 
 ---
 
-## 📈 Future Enhancements
+## Future Enhancements
 
 ### Phase 2
 - EDI (Electronic Data Interchange) integration
@@ -189,17 +189,17 @@ Through this project, I have gained hands-on experience in:
 
 ---
 
-## 👤 Author Information
+##  Author Information
 
-**Name:** [Your Name]  
-**Roll Number:** [Your Roll Number]  
-**Program:** KIIT SAP Training Program  
-**Specialization:** SAP SD (Sales & Distribution)  
-**Submission Date:** April 21, 2026
+**Name:** Anushka Anand 
+**Roll Number:** 23052225
+**Program:** B.Tech 
+**Specialization:**  Computer Science and Engineering
+**Submission Date:** April 17,2026
 
 ---
 
-## 📄 Documentation
+##  Documentation
 
 The complete project documentation is available in two formats:
 - **PDF:** `O2C_Project_Documentation.pdf` (Professional report - 10 pages)
@@ -210,7 +210,7 @@ Detailed step-by-step process guide (50+ pages):
 
 ---
 
-## 🔗 Quick Links
+##  Quick Links
 
 - [Detailed Process Guide](03_O2C_Process/step_by_step_process.md)
 - [Company Blueprint](01_Company_Blueprint/company_code_setup.txt)
@@ -219,19 +219,19 @@ Detailed step-by-step process guide (50+ pages):
 
 ---
 
-## 📜 License
+##  License
 
 This project is created for educational purposes as part of the KIIT SAP Training Program capstone project.
 
 ---
 
-## ✉️ Contact
+##  Contact
 
 For any questions or clarifications about this project, please reach out through the KIIT SAP Training Program channels.
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - KIIT SAP Training Program instructors and mentors
 - SAP community documentation and resources
@@ -239,8 +239,3 @@ For any questions or clarifications about this project, please reach out through
 
 ---
 
-**Project Status:** ✅ Complete | **Go-Live Ready:** Yes | **Test Pass Rate:** 100%
-
----
-
-*This project demonstrates practical application of SAP SD concepts and serves as a portfolio piece showcasing enterprise ERP implementation skills.*
